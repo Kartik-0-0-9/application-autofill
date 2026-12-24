@@ -1,0 +1,253 @@
+{
+  "_readme": "Your autofill profile for PhD, internship and job forms. Fill in what you have; empty values are never typed into a form (the extension lists them under 'Add to profile' instead). Dates as YYYY-MM-DD or YYYY-MM. 'story.highlights' holds 2 to 6 things you did: the drafted answers use only these facts, so write them as you would say them. Keep this file private: it is your personal data.",
+  "_confirm": [
+    "personal, contact and the two addresses: name exactly as in your passport",
+    "education: your current and previous degrees, with grade and scale (e.g. 8.2 out of 10)",
+    "tests: GRE, TOEFL/IELTS, GATE or others you have taken, or leave empty",
+    "experience and answers: short texts reused across forms (skills, awards, languages)",
+    "story: research interests and 2 to 6 highlights; drafted answers are built only from these",
+    "internship: dates you are free, stipend expectations, work authorisation (for internship and job forms)"
+  ],
+  "personal": {
+    "title": "",
+    "firstName": "",
+    "middleName": "",
+    "lastName": "",
+    "fullName": "",
+    "nameAsInPassport": "",
+    "gender": "",
+    "dateOfBirth": "",
+    "placeOfBirth": "",
+    "countryOfBirth": "",
+    "nationality": "",
+    "citizenshipCountry": "",
+    "maritalStatus": "",
+    "fatherName": "",
+    "motherName": "",
+    "category": "",
+    "disability": "",
+    "nativeLanguage": ""
+  },
+  "contact": {
+    "email": "",
+    "altEmail": "",
+    "phone": "",
+    "phoneCountryCode": "",
+    "phoneNational": "",
+    "linkedin": "",
+    "website": "",
+    "github": ""
+  },
+  "currentAddress": {
+    "line1": "",
+    "line2": "",
+    "city": "",
+    "state": "",
+    "postalCode": "",
+    "country": ""
+  },
+  "permanentAddress": {
+    "line1": "",
+    "line2": "",
+    "city": "",
+    "state": "",
+    "postalCode": "",
+    "country": ""
+  },
+  "education": {
+    "highestLevelByStart": "",
+    "masters": {
+      "level": "Master's",
+      "degreeName": "",
+      "degreeShort": "",
+      "fieldOfStudy": "",
+      "specialization": "",
+      "department": "",
+      "institution": "",
+      "institutionRegistryName": "",
+      "website": "",
+      "city": "",
+      "state": "",
+      "country": "",
+      "startDate": "",
+      "endDate": "",
+      "completed": false,
+      "gradeMax": "",
+      "gradeMinPass": "",
+      "gpa": "",
+      "gpaText": "",
+      "gpa4": "",
+      "percentage": "",
+      "classification": "",
+      "rank": "",
+      "durationYears": "",
+      "languageOfInstruction": "",
+      "thesisTitle": "",
+      "thesisSupervisor": "",
+      "thesisLab": "",
+      "rollNumber": ""
+    },
+    "bachelors": {
+      "level": "Bachelor's",
+      "degreeName": "",
+      "degreeShort": "",
+      "fieldOfStudy": "",
+      "specialization": "",
+      "department": "",
+      "institution": "",
+      "institutionRegistryName": "",
+      "affiliatedUniversity": "",
+      "website": "",
+      "city": "",
+      "state": "",
+      "country": "",
+      "startDate": "",
+      "endDate": "",
+      "completed": false,
+      "gradeMax": "",
+      "gradeMinPass": "",
+      "gpa": "",
+      "gpaText": "",
+      "gpa4": "",
+      "percentage": "",
+      "classification": "",
+      "rank": "",
+      "durationYears": "",
+      "languageOfInstruction": "",
+      "thesisTitle": "",
+      "thesisSupervisor": ""
+    },
+    "class12": {
+      "level": "Class XII (Senior Secondary)",
+      "board": "",
+      "institution": "",
+      "city": "",
+      "state": "",
+      "country": "",
+      "stream": "",
+      "year": "",
+      "endDate": "",
+      "percentage": "",
+      "gradeMax": "",
+      "gradeMinPass": "",
+      "gpa": ""
+    },
+    "class10": {
+      "level": "Class X (Secondary)",
+      "board": "",
+      "institution": "",
+      "city": "",
+      "state": "",
+      "country": "",
+      "year": "",
+      "endDate": "",
+      "percentage": "",
+      "gradeMax": "",
+      "gradeMinPass": "",
+      "gpa": ""
+    }
+  },
+  "tests": {
+    "gateDA": {
+      "paper": "",
+      "year": "",
+      "rank": "",
+      "score": "",
+      "result": ""
+    },
+    "kvpy": {
+      "year": "",
+      "rank": "",
+      "result": ""
+    },
+    "jeeMain": {
+      "year": "",
+      "result": ""
+    },
+    "ngpe": {
+      "year": "",
+      "result": ""
+    },
+    "englishTest": {
+      "taken": false,
+      "name": "",
+      "score": "",
+      "date": ""
+    }
+  },
+  "experience": {
+    "currentPosition": "",
+    "currentOrganisation": "",
+    "internshipsAtHostBefore": "",
+    "otherInternships": "",
+    "internshipsText": "",
+    "labExperience": "",
+    "labExperienceText": "",
+    "publications": "",
+    "publicationsText": ""
+  },
+  "answers": {
+    "skills": "",
+    "awards": "",
+    "scholarships": "",
+    "languages": "",
+    "englishProficiency": "",
+    "olympiads": "",
+    "otherApplications": "",
+    "howHeard": ""
+  },
+  "internship": {
+    "_readme": "Used on internship and job forms. Dates as YYYY-MM-DD. true/false for yes-no questions.",
+    "availableFrom": "",
+    "availableUntil": "",
+    "availabilityText": "",
+    "durationText": "",
+    "durationChoice": "",
+    "hoursPerWeek": "",
+    "fullOrPartTime": "",
+    "canJoinImmediately": "",
+    "expectedStipend": "",
+    "currentCTC": "",
+    "noticePeriod": "",
+    "willingToRelocate": "",
+    "preferredLocations": "",
+    "preferredLocationChoice": "",
+    "workMode": "",
+    "workModeChoice": "",
+    "authorizedToWorkIn": [],
+    "yearOfStudy": "",
+    "yearOfStudyChoice": "",
+    "yearOfStudyAlt": "",
+    "programmingLanguages": "",
+    "resumeUrl": ""
+  },
+  "story": {
+    "_readme": "Facts the drafter builds answers from, in the style picked in the popup (formal, academic or informal). Keep them true and specific; every draft is marked amber for you to edit. Each highlight: 'current' true for ongoing work, 'verb' (built / developed / worked on) for finished work.",
+    "whoIAm": "",
+    "focus": "",
+    "highlights": [
+      {
+        "id": "example",
+        "current": false,
+        "verb": "worked on",
+        "tags": [],
+        "short": "",
+        "detail": ""
+      }
+    ],
+    "strengths": [],
+    "goals": "",
+    "learnHope": "",
+    "leadership": "",
+    "teamwork": "",
+    "challenge": "",
+    "challengeLesson": ""
+  },
+  "customAnswers": [
+    {
+      "_example": "",
+      "match": "",
+      "value": ""
+    }
+  ]
+}

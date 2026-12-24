@@ -1,0 +1,3 @@
+# Personal profile exports hold private details: never commit them
+*-profile.json
+*.zip

@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "version": "2.1.0",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Application Autofill"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "optional_host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html",
+  "commands": {
+    "fill-page": {
+      "suggested_key": {
+        "default": "Alt+Shift+F",
+        "mac": "Alt+Shift+F"
+      },
+      "description": "Fill this page"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "name": "Application Autofill: PhD, internship and job forms",
+  "short_name": "Application Autofill",
+  "description": "Fills PhD, internship and job application forms from your profile and drafts short answers for you to check. Never submits."
+}

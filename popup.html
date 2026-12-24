@@ -1,0 +1,36 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <header><div class="t" id="name">Autofill</div><div class="s">PhD, internship and job forms</div></header>
+  <main>
+    <div id="setup" class="setup" hidden><b>Set up your profile first.</b> Import your profile file or fill in the blank one: the autofill only types what is in it.<button id="setupbtn" class="primary">Open profile</button></div>
+    <div class="grid">
+      <label>Form type
+        <select id="mode">
+          <option value="phd">PhD / master's</option>
+          <option value="research">Research internship</option>
+          <option value="industry">Industry / job</option>
+        </select>
+      </label>
+      <label>Writing style
+        <select id="tone">
+          <option value="formal">Formal</option>
+          <option value="academic">Academic</option>
+          <option value="informal">Informal</option>
+        </select>
+      </label>
+      <label>Organisation <input id="org" placeholder="e.g. Google DeepMind"></label>
+      <label>Role <input id="role" placeholder="e.g. Research Intern"></label>
+    </div>
+    <label class="chk"><input type="checkbox" id="write"> Draft answers to open questions (marked amber for you to edit)</label>
+    <button id="fill" class="primary">Fill this page</button>
+    <div class="row">
+      <button id="preview">Preview only</button>
+      <button id="clear">Clear marks</button>
+    </div>
+    <label class="chk"><input type="checkbox" id="overwrite"> Overwrite fields that already have text</label>
+    <div id="out"></div>
+  </main>
+  <footer><a href="#" id="opts">Edit profile</a><span>Shortcut: Alt+Shift+F</span></footer>
+  <script src="common.js"></script><script src="popup.js"></script>
+</body></html>
